@@ -7,7 +7,7 @@ Navigate through challenging mazes, collect crystals, avoid enemies, use special
 
 ## 🌐 Play Online
 
-**[▶ PLAY CYBER MAZE V2](https://hackathon76.github.io/Cybermaze/)**
+**[▶ PLAY CYBER MAZE V2](https://nexusmnv1405.github.io/Cybermaze/)**
 
 ## ✨ Features
 
