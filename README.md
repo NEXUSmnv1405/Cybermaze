@@ -64,7 +64,7 @@ Cybermaze/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/hackathon76/Cybermaze.git
+git clone https://github.com/NEXUSmnv1405/Cybermaze.git
 ```
 
 2. Open the project folder:
@@ -81,7 +81,7 @@ No additional dependencies or installation are required.
 
 This project is deployed using **GitHub Pages**.
 
-**Live Demo:** https://hackathon76.github.io/Cybermaze/
+**Live Demo:** https://NEXUSmnv1405.github.io/Cybermaze/
 
 ## 🎯 Project Goals
 
@@ -109,7 +109,7 @@ Potential features for future versions:
 **Project:** Cyber Maze V2  
 **Category:** Browser-based 2D Game  
 **Built with:** HTML, CSS and JavaScript  
-**Repository:** [GitHub – Cybermaze](https://github.com/hackathon76/Cybermaze)
+**Repository:** [GitHub – Cybermaze](https://github.com/NEXUSmnv1405/Cybermaze)
 
 ---
 
